@@ -1,0 +1,6 @@
+Pesos finais: [0.1, 0.0]
+Bias final: 0.0
+Entrada: [0, 0] -> Esperado: 0 | Previsto: 0
+Entrada: [0, 1] -> Esperado: 0 | Previsto: 0
+Entrada: [1, 0] -> Esperado: 1 | Previsto: 1
+Entrada: [1, 1] -> Esperado: 1 | Previsto: 1
